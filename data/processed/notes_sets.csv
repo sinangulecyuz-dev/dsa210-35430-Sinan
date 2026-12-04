@@ -1,0 +1,578 @@
+date,exercise,set_number,weight_kg,reps,load_type,failed,source
+2025-09-29,Cable Fly,1,5.0,10,external,False,iphone_notes
+2025-09-29,Cable Fly,2,5.0,10,external,False,iphone_notes
+2025-09-29,Cable Fly,3,5.0,10,external,False,iphone_notes
+2025-09-29,Incline Dumbbell Press,1,20.0,10,external,False,iphone_notes
+2025-09-29,Incline Dumbbell Press,2,26.0,10,external,False,iphone_notes
+2025-09-29,Incline Dumbbell Press,3,26.0,10,external,False,iphone_notes
+2025-09-29,Lateral Raise,1,8.0,10,external,False,iphone_notes
+2025-09-29,Lateral Raise,2,12.0,10,external,False,iphone_notes
+2025-09-29,Lateral Raise,3,12.0,10,external,False,iphone_notes
+2025-09-29,Triceps Pushdown,1,25.0,10,external,False,iphone_notes
+2025-09-29,Triceps Pushdown,2,25.0,10,external,False,iphone_notes
+2025-09-29,Triceps Pushdown,3,25.0,10,external,False,iphone_notes
+2025-09-29,Triceps Pushdown,4,10.0,10,external,False,iphone_notes
+2025-09-29,Triceps Pushdown,5,10.0,10,external,False,iphone_notes
+2025-09-29,Triceps Pushdown,6,10.0,10,external,False,iphone_notes
+2025-09-30,Dumbbell Curl,1,14.0,10,external,False,iphone_notes
+2025-09-30,Dumbbell Curl,2,14.0,10,external,False,iphone_notes
+2025-09-30,Hammer Curl,1,14.0,6,external,False,iphone_notes
+2025-09-30,Hammer Curl,2,12.0,7,external,False,iphone_notes
+2025-09-30,Hammer Curl,3,12.0,8,external,False,iphone_notes
+2025-09-30,Lat Pulldown,1,66.0,10,external,False,iphone_notes
+2025-09-30,Lat Pulldown,2,70.0,10,external,False,iphone_notes
+2025-09-30,Lat Pulldown,3,70.0,10,external,False,iphone_notes
+2025-09-30,Machine Row,1,95.0,10,external,False,iphone_notes
+2025-09-30,Machine Row,2,95.0,10,external,False,iphone_notes
+2025-09-30,Machine Row,3,30.0,10,external,False,iphone_notes
+2025-09-30,Machine Row,4,40.0,10,external,False,iphone_notes
+2025-10-01,Leg Curl,1,45.0,10,external,False,iphone_notes
+2025-10-01,Leg Curl,2,45.0,10,external,False,iphone_notes
+2025-10-01,Leg Extension,1,55.0,10,external,False,iphone_notes
+2025-10-01,Leg Extension,2,55.0,10,external,False,iphone_notes
+2025-10-01,Squat,1,80.0,10,external,False,iphone_notes
+2025-10-01,Squat,2,80.0,10,external,False,iphone_notes
+2025-10-02,Cable Fly,1,6.0,9,external,False,iphone_notes
+2025-10-02,Cable Fly,2,6.0,9,external,False,iphone_notes
+2025-10-02,Cable Fly,3,5.0,10,external,False,iphone_notes
+2025-10-02,Incline Dumbbell Press,1,28.0,10,external,False,iphone_notes
+2025-10-02,Incline Dumbbell Press,2,28.0,10,external,False,iphone_notes
+2025-10-02,Incline Dumbbell Press,3,28.0,8,external,False,iphone_notes
+2025-10-02,Lateral Raise,1,14.0,10,external,False,iphone_notes
+2025-10-02,Lateral Raise,2,14.0,10,external,False,iphone_notes
+2025-10-02,Lateral Raise,3,14.0,10,external,False,iphone_notes
+2025-10-02,Triceps Pushdown,1,30.0,10,external,False,iphone_notes
+2025-10-02,Triceps Pushdown,2,30.0,8,external,False,iphone_notes
+2025-10-02,Triceps Pushdown,3,30.0,5,external,False,iphone_notes
+2025-10-03,Cable Curl,1,4.0,10,external,False,iphone_notes
+2025-10-03,Cable Curl,2,5.0,9,external,False,iphone_notes
+2025-10-03,Cable Curl,3,5.0,6,external,False,iphone_notes
+2025-10-03,Hammer Curl,1,14.0,4,external,False,iphone_notes
+2025-10-03,Hammer Curl,2,12.0,7,external,False,iphone_notes
+2025-10-03,Hammer Curl,3,12.0,4,external,False,iphone_notes
+2025-10-03,Lat Pulldown,1,70.0,10,external,False,iphone_notes
+2025-10-03,Lat Pulldown,2,70.0,10,external,False,iphone_notes
+2025-10-03,Lat Pulldown,3,70.0,10,external,False,iphone_notes
+2025-10-03,Machine Row,1,42.5,10,external,False,iphone_notes
+2025-10-03,Machine Row,2,45.0,10,external,False,iphone_notes
+2025-10-03,Single Arm Low Row,1,95.0,10,external,False,iphone_notes
+2025-10-03,Single Arm Low Row,2,95.0,10,external,False,iphone_notes
+2025-10-06,Cable Fly,1,6.0,10,external,False,iphone_notes
+2025-10-06,Cable Fly,2,6.0,10,external,False,iphone_notes
+2025-10-06,Cable Fly,3,6.0,10,external,False,iphone_notes
+2025-10-06,Dumbbell Shoulder Press,1,20.0,10,external,False,iphone_notes
+2025-10-06,Dumbbell Shoulder Press,2,20.0,9,external,False,iphone_notes
+2025-10-06,Incline Dumbbell Press,1,30.0,10,external,False,iphone_notes
+2025-10-06,Incline Dumbbell Press,2,30.0,6,external,False,iphone_notes
+2025-10-06,Lateral Raise,1,16.0,10,external,False,iphone_notes
+2025-10-06,Lateral Raise,2,16.0,10,external,False,iphone_notes
+2025-10-06,Lateral Raise,3,16.0,10,external,False,iphone_notes
+2025-10-06,Triceps Pushdown,1,27.5,6,external,False,iphone_notes
+2025-10-06,Triceps Pushdown,2,27.5,5,external,False,iphone_notes
+2025-10-06,Triceps Pushdown,3,25.0,6,external,False,iphone_notes
+2025-10-07,Dumbbell Curl,1,12.0,6,external,False,iphone_notes
+2025-10-07,Dumbbell Curl,2,12.0,5,external,False,iphone_notes
+2025-10-07,Dumbbell Curl,3,12.0,6,external,False,iphone_notes
+2025-10-07,Hammer Curl,1,14.0,5,external,False,iphone_notes
+2025-10-07,Hammer Curl,2,12.0,5,external,False,iphone_notes
+2025-10-07,Hammer Curl,3,12.0,4,external,False,iphone_notes
+2025-10-07,Hammer Curl,4,14.0,5,external,False,iphone_notes
+2025-10-07,Lat Pulldown,1,77.0,10,external,False,iphone_notes
+2025-10-07,Lat Pulldown,2,77.0,10,external,False,iphone_notes
+2025-10-07,Lat Pulldown,3,77.0,8,external,False,iphone_notes
+2025-10-07,Machine Row,1,42.5,10,external,False,iphone_notes
+2025-10-07,Machine Row,2,47.5,10,external,False,iphone_notes
+2025-10-07,Single Arm Low Row,1,97.5,10,external,False,iphone_notes
+2025-10-07,Single Arm Low Row,2,97.5,10,external,False,iphone_notes
+2025-10-08,Leg Curl,1,55.0,10,external,False,iphone_notes
+2025-10-08,Leg Curl,2,60.0,10,external,False,iphone_notes
+2025-10-08,Leg Extension,1,65.0,10,external,False,iphone_notes
+2025-10-08,Leg Extension,2,70.0,10,external,False,iphone_notes
+2025-10-08,Leg Extension,3,70.0,10,external,False,iphone_notes
+2025-10-08,Squat,1,60.0,10,external,False,iphone_notes
+2025-10-08,Squat,2,80.0,10,external,False,iphone_notes
+2025-10-08,Squat,3,60.0,10,external,False,iphone_notes
+2025-10-10,Cable Fly,1,6.0,10,external,False,iphone_notes
+2025-10-10,Cable Fly,2,6.0,10,external,False,iphone_notes
+2025-10-10,Cable Fly,3,6.0,10,external,False,iphone_notes
+2025-10-10,Dumbbell Shoulder Press,1,22.0,10,external,False,iphone_notes
+2025-10-10,Dumbbell Shoulder Press,2,22.0,8,external,False,iphone_notes
+2025-10-10,Incline Dumbbell Press,1,30.0,9,external,False,iphone_notes
+2025-10-10,Incline Dumbbell Press,2,30.0,8,external,False,iphone_notes
+2025-10-10,Lateral Raise,1,12.0,12,external,False,iphone_notes
+2025-10-10,Lateral Raise,2,12.0,10,external,False,iphone_notes
+2025-10-10,Lateral Raise,3,12.0,10,external,False,iphone_notes
+2025-10-10,Triceps Pushdown,1,25.0,7,external,False,iphone_notes
+2025-10-10,Triceps Pushdown,2,25.0,5,external,False,iphone_notes
+2025-10-10,Triceps Pushdown,3,25.0,10,external,False,iphone_notes
+2025-10-10,Triceps Pushdown,4,25.0,10,external,False,iphone_notes
+2025-10-13,Cable Fly,1,6.0,10,external,False,iphone_notes
+2025-10-13,Cable Fly,2,6.0,10,external,False,iphone_notes
+2025-10-13,Cable Fly,3,6.0,10,external,False,iphone_notes
+2025-10-13,Dumbbell Curl,1,12.0,6,external,False,iphone_notes
+2025-10-13,Dumbbell Curl,2,10.0,7,external,False,iphone_notes
+2025-10-13,Dumbbell Curl,3,10.0,7,external,False,iphone_notes
+2025-10-13,Dumbbell Shoulder Press,1,24.0,6,external,False,iphone_notes
+2025-10-13,Dumbbell Shoulder Press,2,24.0,6,external,False,iphone_notes
+2025-10-13,Hammer Curl,1,14.0,5,external,False,iphone_notes
+2025-10-13,Hammer Curl,2,12.0,7,external,False,iphone_notes
+2025-10-13,Hammer Curl,3,12.0,5,external,False,iphone_notes
+2025-10-13,Hammer Curl,4,12.0,7,external,False,iphone_notes
+2025-10-13,Incline Dumbbell Press,1,30.0,9,external,False,iphone_notes
+2025-10-13,Incline Dumbbell Press,2,30.0,8,external,False,iphone_notes
+2025-10-13,Lat Pulldown,1,77.0,10,external,False,iphone_notes
+2025-10-13,Lat Pulldown,2,77.0,10,external,False,iphone_notes
+2025-10-13,Lat Pulldown,3,80.0,9,external,False,iphone_notes
+2025-10-13,Lateral Raise,1,12.0,12,external,False,iphone_notes
+2025-10-13,Lateral Raise,2,12.0,10,external,False,iphone_notes
+2025-10-13,Lateral Raise,3,12.0,10,external,False,iphone_notes
+2025-10-13,Machine Row,1,47.5,10,external,False,iphone_notes
+2025-10-13,Machine Row,2,50.0,10,external,False,iphone_notes
+2025-10-13,Overhead Triceps Extension,1,16.0,10,external,False,iphone_notes
+2025-10-13,Overhead Triceps Extension,2,18.0,10,external,False,iphone_notes
+2025-10-13,Single Arm Low Row,1,97.5,10,external,False,iphone_notes
+2025-10-13,Single Arm Low Row,2,97.5,10,external,False,iphone_notes
+2025-10-13,Single Arm Low Row,3,97.5,10,external,False,iphone_notes
+2025-10-13,Triceps Pushdown,1,30.0,4,external,False,iphone_notes
+2025-10-13,Triceps Pushdown,2,25.0,7,external,False,iphone_notes
+2025-10-13,Triceps Pushdown,3,25.0,10,external,False,iphone_notes
+2025-10-15,Leg Curl,1,70.0,5,external,False,iphone_notes
+2025-10-15,Leg Curl,2,65.0,9,external,False,iphone_notes
+2025-10-15,Leg Extension,1,80.0,10,external,False,iphone_notes
+2025-10-15,Leg Extension,2,80.0,10,external,False,iphone_notes
+2025-10-15,Leg Extension,3,80.0,10,external,False,iphone_notes
+2025-10-15,Squat,1,70.0,10,external,False,iphone_notes
+2025-10-15,Squat,2,75.0,10,external,False,iphone_notes
+2025-10-15,Squat,3,75.0,10,external,False,iphone_notes
+2025-10-16,Cable Fly,1,6.0,10,external,False,iphone_notes
+2025-10-16,Cable Fly,2,6.0,10,external,False,iphone_notes
+2025-10-16,Dumbbell Shoulder Press,1,24.0,7,external,False,iphone_notes
+2025-10-16,Dumbbell Shoulder Press,2,24.0,7,external,False,iphone_notes
+2025-10-16,Incline Dumbbell Press,1,28.0,10,external,False,iphone_notes
+2025-10-16,Incline Dumbbell Press,2,28.0,10,external,False,iphone_notes
+2025-10-16,Lateral Raise,1,12.0,12,external,False,iphone_notes
+2025-10-16,Lateral Raise,2,12.0,10,external,False,iphone_notes
+2025-10-16,Lateral Raise,3,12.0,10,external,False,iphone_notes
+2025-10-20,Cable Fly,1,7.0,9,external,False,iphone_notes
+2025-10-20,Cable Fly,2,7.0,7,external,False,iphone_notes
+2025-10-20,Cable Fly,3,6.0,10,external,False,iphone_notes
+2025-10-20,Dumbbell Shoulder Press,1,24.0,9,external,False,iphone_notes
+2025-10-20,Dumbbell Shoulder Press,2,24.0,7,external,False,iphone_notes
+2025-10-20,Incline Dumbbell Press,1,32.0,7,external,False,iphone_notes
+2025-10-20,Incline Dumbbell Press,2,32.0,6,external,False,iphone_notes
+2025-10-20,Lateral Raise,1,12.0,12,external,False,iphone_notes
+2025-10-20,Lateral Raise,2,12.0,10,external,False,iphone_notes
+2025-10-20,Lateral Raise,3,12.0,10,external,False,iphone_notes
+2025-10-20,Overhead Triceps Extension,1,20.0,10,external,False,iphone_notes
+2025-10-20,Overhead Triceps Extension,2,20.0,10,external,False,iphone_notes
+2025-10-20,Triceps Pushdown,1,30.0,7,external,False,iphone_notes
+2025-10-20,Triceps Pushdown,2,25.0,10,external,False,iphone_notes
+2025-10-21,Dumbbell Curl,1,12.0,7,external,False,iphone_notes
+2025-10-21,Dumbbell Curl,2,12.0,5,external,False,iphone_notes
+2025-10-21,Dumbbell Curl,3,12.0,5,external,False,iphone_notes
+2025-10-21,Hammer Curl,1,14.0,5,external,False,iphone_notes
+2025-10-21,Hammer Curl,2,12.0,7,external,False,iphone_notes
+2025-10-21,Hammer Curl,3,12.0,5,external,False,iphone_notes
+2025-10-21,Lat Pulldown,1,80.0,10,external,False,iphone_notes
+2025-10-21,Lat Pulldown,2,80.0,9,external,False,iphone_notes
+2025-10-21,Lat Pulldown,3,80.0,7,external,False,iphone_notes
+2025-10-21,Machine Row,1,50.0,10,external,False,iphone_notes
+2025-10-21,Machine Row,2,50.0,10,external,False,iphone_notes
+2025-10-21,Single Arm Low Row,1,97.5,10,external,False,iphone_notes
+2025-10-21,Single Arm Low Row,2,97.5,10,external,False,iphone_notes
+2025-10-22,Leg Curl,1,70.0,10,external,False,iphone_notes
+2025-10-22,Leg Curl,2,70.0,10,external,False,iphone_notes
+2025-10-22,Leg Extension,1,85.0,10,external,False,iphone_notes
+2025-10-22,Leg Extension,2,85.0,10,external,False,iphone_notes
+2025-10-22,Leg Extension,3,85.0,10,external,False,iphone_notes
+2025-10-22,Squat,1,80.0,7,external,False,iphone_notes
+2025-10-22,Squat,2,80.0,6,external,False,iphone_notes
+2025-10-22,Squat,3,70.0,10,external,False,iphone_notes
+2025-10-27,Cable Fly,1,7.0,10,external,False,iphone_notes
+2025-10-27,Cable Fly,2,7.0,6,external,False,iphone_notes
+2025-10-27,Cable Fly,3,6.0,10,external,False,iphone_notes
+2025-10-27,Dumbbell Shoulder Press,1,24.0,9,external,False,iphone_notes
+2025-10-27,Dumbbell Shoulder Press,2,24.0,8,external,False,iphone_notes
+2025-10-27,Incline Dumbbell Press,1,32.0,8,external,False,iphone_notes
+2025-10-27,Incline Dumbbell Press,2,32.0,7,external,False,iphone_notes
+2025-10-27,Lateral Raise,1,12.0,12,external,False,iphone_notes
+2025-10-27,Lateral Raise,2,12.0,12,external,False,iphone_notes
+2025-10-27,Lateral Raise,3,12.0,0,external,True,iphone_notes
+2025-10-27,Overhead Triceps Extension,1,24.0,7,external,False,iphone_notes
+2025-10-27,Overhead Triceps Extension,2,24.0,10,external,False,iphone_notes
+2025-10-27,Triceps Pushdown,1,30.0,8,external,False,iphone_notes
+2025-10-27,Triceps Pushdown,2,25.0,10,external,False,iphone_notes
+2025-10-28,Dumbbell Curl,1,14.0,7,external,False,iphone_notes
+2025-10-28,Dumbbell Curl,2,12.0,7,external,False,iphone_notes
+2025-10-28,Dumbbell Curl,3,12.0,6,external,False,iphone_notes
+2025-10-28,Hammer Curl,1,12.0,7,external,False,iphone_notes
+2025-10-28,Lat Pulldown,1,80.0,10,external,False,iphone_notes
+2025-10-28,Lat Pulldown,2,80.0,10,external,False,iphone_notes
+2025-10-28,Lat Pulldown,3,80.0,9,external,False,iphone_notes
+2025-10-28,Machine Row,1,25.0,10,external,False,iphone_notes
+2025-10-28,Machine Row,2,30.0,10,external,False,iphone_notes
+2025-10-28,Single Arm Low Row,1,97.5,10,external,False,iphone_notes
+2025-10-28,Single Arm Low Row,2,97.5,10,external,False,iphone_notes
+2025-10-28,Wrist Curl,1,9.0,10,external,False,iphone_notes
+2025-10-28,Wrist Curl,2,10.0,10,external,False,iphone_notes
+2025-10-28,Wrist Curl,3,10.0,10,external,False,iphone_notes
+2025-10-29,Hip Adductor,1,60.0,10,external,False,iphone_notes
+2025-10-29,Hip Adductor,2,70.0,7,external,False,iphone_notes
+2025-10-29,Leg Curl,1,75.0,5,external,False,iphone_notes
+2025-10-29,Leg Curl,2,70.0,9,external,False,iphone_notes
+2025-10-29,Leg Extension,1,85.0,10,external,False,iphone_notes
+2025-10-29,Leg Extension,2,90.0,10,external,False,iphone_notes
+2025-10-29,Leg Extension,3,90.0,10,external,False,iphone_notes
+2025-10-29,Squat,1,60.0,10,external,False,iphone_notes
+2025-10-29,Squat,2,80.0,10,external,False,iphone_notes
+2025-10-29,Squat,3,80.0,10,external,False,iphone_notes
+2025-11-13,Cable Fly,1,7.0,10,external,False,iphone_notes
+2025-11-13,Cable Fly,2,7.0,5,external,False,iphone_notes
+2025-11-13,Cable Fly,3,6.0,10,external,False,iphone_notes
+2025-11-13,Dumbbell Shoulder Press,1,24.0,10,external,False,iphone_notes
+2025-11-13,Dumbbell Shoulder Press,2,26.0,7,external,False,iphone_notes
+2025-11-13,Incline Dumbbell Press,1,32.0,10,external,False,iphone_notes
+2025-11-13,Incline Dumbbell Press,2,32.0,5,external,False,iphone_notes
+2025-11-13,Lateral Raise,1,12.0,12,external,False,iphone_notes
+2025-11-13,Lateral Raise,2,12.0,12,external,False,iphone_notes
+2025-11-13,Lateral Raise,3,12.0,12,external,False,iphone_notes
+2025-11-13,Overhead Triceps Extension,1,24.0,7,external,False,iphone_notes
+2025-11-13,Overhead Triceps Extension,2,24.0,10,external,False,iphone_notes
+2025-11-13,Triceps Pushdown,1,30.0,6,external,False,iphone_notes
+2025-11-13,Triceps Pushdown,2,25.0,10,external,False,iphone_notes
+2025-11-14,Dumbbell Curl,1,14.0,6,external,False,iphone_notes
+2025-11-14,Dumbbell Curl,2,12.0,6,external,False,iphone_notes
+2025-11-14,Face Pull,1,30.0,10,external,False,iphone_notes
+2025-11-14,Face Pull,2,30.0,10,external,False,iphone_notes
+2025-11-14,Hammer Curl,1,12.0,6,external,False,iphone_notes
+2025-11-14,Hammer Curl,2,12.0,4,external,False,iphone_notes
+2025-11-14,Lat Pulldown,1,63.0,12,external,False,iphone_notes
+2025-11-14,Lat Pulldown,2,70.0,10,external,False,iphone_notes
+2025-11-14,Lat Pulldown,3,70.0,10,external,False,iphone_notes
+2025-11-14,Lat Pulldown,4,57.0,10,external,False,iphone_notes
+2025-11-14,Machine Row,1,50.0,10,external,False,iphone_notes
+2025-11-14,Wrist Curl,1,10.0,10,external,False,iphone_notes
+2025-11-14,Wrist Curl,2,14.0,10,external,False,iphone_notes
+2025-11-14,Wrist Curl,3,14.0,12,external,False,iphone_notes
+2025-11-17,Cable Fly,1,7.0,10,external,False,iphone_notes
+2025-11-17,Cable Fly,2,7.0,7,external,False,iphone_notes
+2025-11-17,Cable Fly,3,6.0,10,external,False,iphone_notes
+2025-11-17,Dumbbell Shoulder Press,1,26.0,8,external,False,iphone_notes
+2025-11-17,Dumbbell Shoulder Press,2,26.0,7,external,False,iphone_notes
+2025-11-17,Incline Dumbbell Press,1,32.0,10,external,False,iphone_notes
+2025-11-17,Incline Dumbbell Press,2,32.0,6,external,False,iphone_notes
+2025-11-17,Lateral Raise,1,12.0,12,external,False,iphone_notes
+2025-11-17,Lateral Raise,2,12.0,12,external,False,iphone_notes
+2025-11-17,Lateral Raise,3,12.0,12,external,False,iphone_notes
+2025-11-17,Overhead Triceps Extension,1,24.0,8,external,False,iphone_notes
+2025-11-17,Overhead Triceps Extension,2,24.0,7,external,False,iphone_notes
+2025-11-17,Triceps Pushdown,1,30.0,7,external,False,iphone_notes
+2025-11-17,Triceps Pushdown,2,25.0,10,external,False,iphone_notes
+2025-11-19,Dumbbell Curl,1,14.0,6,external,False,iphone_notes
+2025-11-19,Dumbbell Curl,2,12.0,6,external,False,iphone_notes
+2025-11-19,Face Pull,1,30.0,10,external,False,iphone_notes
+2025-11-19,Hammer Curl,1,12.0,6,external,False,iphone_notes
+2025-11-19,Hammer Curl,2,12.0,4,external,False,iphone_notes
+2025-11-19,Lat Pulldown,1,70.0,10,external,False,iphone_notes
+2025-11-19,Lat Pulldown,2,77.0,10,external,False,iphone_notes
+2025-11-19,Lat Pulldown,3,77.0,10,external,False,iphone_notes
+2025-11-19,Lat Pulldown,4,70.0,10,external,False,iphone_notes
+2025-11-19,Machine Row,1,57.0,10,external,False,iphone_notes
+2025-11-19,Machine Row,2,57.0,10,external,False,iphone_notes
+2025-11-19,Wrist Curl,1,10.0,10,external,False,iphone_notes
+2025-11-19,Wrist Curl,2,14.0,10,external,False,iphone_notes
+2025-11-19,Wrist Curl,3,14.0,12,external,False,iphone_notes
+2025-11-21,Cable Fly,1,7.0,10,external,False,iphone_notes
+2025-11-21,Cable Fly,2,6.0,10,external,False,iphone_notes
+2025-11-21,Cable Fly,3,6.0,10,external,False,iphone_notes
+2025-11-21,Dumbbell Shoulder Press,1,26.0,7,external,False,iphone_notes
+2025-11-21,Dumbbell Shoulder Press,2,26.0,5,external,False,iphone_notes
+2025-11-21,Incline Dumbbell Press,1,32.0,7,external,False,iphone_notes
+2025-11-21,Incline Dumbbell Press,2,32.0,6,external,False,iphone_notes
+2025-11-21,Lateral Raise,1,12.0,12,external,False,iphone_notes
+2025-11-21,Lateral Raise,2,12.0,12,external,False,iphone_notes
+2025-11-21,Lateral Raise,3,12.0,12,external,False,iphone_notes
+2025-11-21,Overhead Triceps Extension,1,24.0,7,external,False,iphone_notes
+2025-11-21,Overhead Triceps Extension,2,24.0,7,external,False,iphone_notes
+2025-11-21,Triceps Pushdown,1,25.0,10,external,False,iphone_notes
+2025-11-21,Triceps Pushdown,2,25.0,10,external,False,iphone_notes
+2025-11-24,Dumbbell Curl,1,14.0,4,external,False,iphone_notes
+2025-11-24,Dumbbell Curl,2,12.0,6,external,False,iphone_notes
+2025-11-24,Face Pull,1,30.0,10,external,False,iphone_notes
+2025-11-24,Hammer Curl,1,12.0,7,external,False,iphone_notes
+2025-11-24,Hammer Curl,2,12.0,4,external,False,iphone_notes
+2025-11-24,Lat Pulldown,1,77.0,10,external,False,iphone_notes
+2025-11-24,Lat Pulldown,2,84.0,7,external,False,iphone_notes
+2025-11-24,Machine Row,1,64.0,10,external,False,iphone_notes
+2025-11-24,Single Arm Low Row,1,97.5,10,external,False,iphone_notes
+2025-11-24,Single Arm Low Row,2,77.0,10,external,False,iphone_notes
+2025-11-24,Wrist Curl,1,14.0,10,external,False,iphone_notes
+2025-11-24,Wrist Curl,2,14.0,12,external,False,iphone_notes
+2025-11-26,Cable Fly,1,7.0,10,external,False,iphone_notes
+2025-11-26,Cable Fly,2,6.0,10,external,False,iphone_notes
+2025-11-26,Cable Fly,3,6.0,10,external,False,iphone_notes
+2025-11-26,Dumbbell Shoulder Press,1,26.0,10,external,False,iphone_notes
+2025-11-26,Dumbbell Shoulder Press,2,26.0,7,external,False,iphone_notes
+2025-11-26,Incline Dumbbell Press,1,34.0,7,external,False,iphone_notes
+2025-11-26,Incline Dumbbell Press,2,34.0,7,external,False,iphone_notes
+2025-11-26,Lateral Raise,1,12.0,12,external,False,iphone_notes
+2025-11-26,Lateral Raise,2,12.0,12,external,False,iphone_notes
+2025-11-26,Lateral Raise,3,12.0,12,external,False,iphone_notes
+2025-11-26,Overhead Triceps Extension,1,24.0,10,external,False,iphone_notes
+2025-11-26,Overhead Triceps Extension,2,24.0,7,external,False,iphone_notes
+2025-11-26,Triceps Pushdown,1,30.0,10,external,False,iphone_notes
+2025-11-26,Triceps Pushdown,2,25.0,10,external,False,iphone_notes
+2025-12-01,Hip Adductor,1,65.0,10,external,False,iphone_notes
+2025-12-01,Leg Curl,1,70.0,10,external,False,iphone_notes
+2025-12-01,Leg Curl,2,70.0,10,external,False,iphone_notes
+2025-12-01,Leg Extension,1,90.0,10,external,False,iphone_notes
+2025-12-01,Leg Extension,2,90.0,10,external,False,iphone_notes
+2025-12-01,Squat,1,60.0,10,external,False,iphone_notes
+2025-12-01,Squat,2,80.0,8,external,False,iphone_notes
+2025-12-01,Squat,3,80.0,5,external,False,iphone_notes
+2025-12-03,Cable Fly,1,7.0,10,external,False,iphone_notes
+2025-12-03,Cable Fly,2,6.0,10,external,False,iphone_notes
+2025-12-03,Cable Fly,3,6.0,10,external,False,iphone_notes
+2025-12-03,Chest Press,1,87.5,5,external,False,iphone_notes
+2025-12-03,Dumbbell Shoulder Press,1,26.0,7,external,False,iphone_notes
+2025-12-03,Dumbbell Shoulder Press,2,26.0,7,external,False,iphone_notes
+2025-12-03,Incline Dumbbell Press,1,34.0,8,external,False,iphone_notes
+2025-12-03,Incline Dumbbell Press,2,34.0,7,external,False,iphone_notes
+2025-12-03,Lateral Raise,1,12.0,12,external,False,iphone_notes
+2025-12-03,Lateral Raise,2,12.0,12,external,False,iphone_notes
+2025-12-03,Lateral Raise,3,12.0,12,external,False,iphone_notes
+2025-12-03,Overhead Triceps Extension,1,24.0,10,external,False,iphone_notes
+2025-12-03,Overhead Triceps Extension,2,24.0,7,external,False,iphone_notes
+2025-12-03,Triceps Pushdown,1,30.0,10,external,False,iphone_notes
+2025-12-03,Triceps Pushdown,2,30.0,7,external,False,iphone_notes
+2025-12-22,Cable Fly,1,6.0,10,external,False,iphone_notes
+2025-12-22,Cable Fly,2,5.0,10,external,False,iphone_notes
+2025-12-22,Cable Fly,3,5.0,10,external,False,iphone_notes
+2025-12-22,Chest Press,1,80.0,6,external,False,iphone_notes
+2025-12-22,Dumbbell Shoulder Press,1,26.0,6,external,False,iphone_notes
+2025-12-22,Dumbbell Shoulder Press,2,26.0,0,external,True,iphone_notes
+2025-12-22,Incline Dumbbell Press,1,32.0,6,external,False,iphone_notes
+2025-12-22,Incline Dumbbell Press,2,30.0,7,external,False,iphone_notes
+2025-12-22,Lateral Raise,1,12.0,12,external,False,iphone_notes
+2025-12-22,Lateral Raise,2,10.0,12,external,False,iphone_notes
+2025-12-22,Lateral Raise,3,8.0,12,external,False,iphone_notes
+2025-12-22,Overhead Triceps Extension,1,24.0,0,external,True,iphone_notes
+2025-12-22,Overhead Triceps Extension,2,24.0,0,external,True,iphone_notes
+2025-12-22,Triceps Pushdown,1,30.0,0,external,True,iphone_notes
+2025-12-22,Triceps Pushdown,2,30.0,0,external,True,iphone_notes
+2025-12-24,Dumbbell Curl,1,14.0,4,external,False,iphone_notes
+2025-12-24,Dumbbell Curl,2,12.0,6,external,False,iphone_notes
+2025-12-24,Face Pull,1,30.0,10,external,False,iphone_notes
+2025-12-24,Hammer Curl,1,12.0,7,external,False,iphone_notes
+2025-12-24,Hammer Curl,2,12.0,4,external,False,iphone_notes
+2025-12-24,Lat Pulldown,1,84.0,7,external,False,iphone_notes
+2025-12-24,Lat Pulldown,2,77.0,8,external,False,iphone_notes
+2025-12-24,Machine Row,1,64.0,0,external,True,iphone_notes
+2025-12-24,Single Arm Low Row,1,97.5,10,external,False,iphone_notes
+2025-12-24,Single Arm Low Row,2,97.5,10,external,False,iphone_notes
+2025-12-24,Wrist Curl,1,14.0,10,external,False,iphone_notes
+2025-12-24,Wrist Curl,2,14.0,12,external,False,iphone_notes
+2026-02-19,Dumbbell Romanian Deadlift,1,16.0,8,external,False,iphone_notes
+2026-02-19,Dumbbell Romanian Deadlift,2,20.0,10,external,False,iphone_notes
+2026-02-19,Dumbbell Romanian Deadlift,3,20.0,10,external,False,iphone_notes
+2026-02-19,Hip Adductor,1,65.0,10,external,False,iphone_notes
+2026-02-19,Hip Adductor,2,65.0,10,external,False,iphone_notes
+2026-02-19,Leg Curl,1,60.0,10,external,False,iphone_notes
+2026-02-19,Leg Curl,2,60.0,10,external,False,iphone_notes
+2026-02-19,Leg Extension,1,85.0,8,external,False,iphone_notes
+2026-02-19,Leg Extension,2,80.0,10,external,False,iphone_notes
+2026-02-19,Squat,1,60.0,10,external,False,iphone_notes
+2026-02-19,Squat,2,80.0,6,external,False,iphone_notes
+2026-02-19,Squat,3,80.0,5,external,False,iphone_notes
+2026-02-23,Cable Fly,1,5.0,12,external,False,iphone_notes
+2026-02-23,Cable Fly,2,5.0,11,external,False,iphone_notes
+2026-02-23,Cable Fly,3,5.0,12,external,False,iphone_notes
+2026-02-23,Chest Press,1,70.0,6,external,False,iphone_notes
+2026-02-23,Chest Press,2,70.0,6,external,False,iphone_notes
+2026-02-23,Chest Press,3,70.0,4,external,False,iphone_notes
+2026-02-23,Incline Dumbbell Press,1,28.0,7,external,False,iphone_notes
+2026-02-23,Incline Dumbbell Press,2,28.0,8,external,False,iphone_notes
+2026-02-23,Incline Dumbbell Press,3,28.0,7,external,False,iphone_notes
+2026-02-23,Incline Dumbbell Press,4,28.0,5,external,False,iphone_notes
+2026-02-23,Overhead Triceps Extension,1,13.6,10,external,False,iphone_notes
+2026-02-23,Overhead Triceps Extension,2,13.6,12,external,False,iphone_notes
+2026-02-23,Triceps Pushdown,1,24.0,5,external,False,iphone_notes
+2026-02-23,Triceps Pushdown,2,22.0,10,external,False,iphone_notes
+2026-02-23,Triceps Pushdown,3,22.0,10,external,False,iphone_notes
+2026-02-26,Dumbbell Curl,1,12.0,8,external,False,iphone_notes
+2026-02-26,Dumbbell Curl,2,14.0,8,external,False,iphone_notes
+2026-02-26,Dumbbell Curl,3,12.0,8,external,False,iphone_notes
+2026-02-26,Face Pull,1,30.0,10,external,False,iphone_notes
+2026-02-26,Face Pull,2,25.0,10,external,False,iphone_notes
+2026-02-26,Face Pull,3,30.0,12,external,False,iphone_notes
+2026-02-26,Hammer Curl,1,12.0,8,external,False,iphone_notes
+2026-02-26,Hammer Curl,2,12.0,8,external,False,iphone_notes
+2026-02-26,Hammer Curl,3,12.0,8,external,False,iphone_notes
+2026-02-26,Lat Pulldown,1,84.0,9,external,False,iphone_notes
+2026-02-26,Lat Pulldown,2,77.0,8,external,False,iphone_notes
+2026-02-26,Lat Pulldown,3,77.0,7,external,False,iphone_notes
+2026-02-26,Machine Row,1,50.0,10,external,False,iphone_notes
+2026-02-26,Machine Row,2,50.0,10,external,False,iphone_notes
+2026-02-26,Single Arm Low Row,1,97.5,10,external,False,iphone_notes
+2026-02-26,Single Arm Low Row,2,97.5,10,external,False,iphone_notes
+2026-02-26,Single Arm Low Row,3,97.5,10,external,False,iphone_notes
+2026-02-26,Wrist Curl,1,14.0,12,external,False,iphone_notes
+2026-02-26,Wrist Curl,2,14.0,10,external,False,iphone_notes
+2026-03-01,Dips,1,0.0,10,bodyweight,False,iphone_notes
+2026-03-01,Dips,2,0.0,8,bodyweight,False,iphone_notes
+2026-03-01,Dips,3,0.0,8,bodyweight,False,iphone_notes
+2026-03-01,Hanging Leg Raise,1,0.0,12,bodyweight,False,iphone_notes
+2026-03-01,Hanging Leg Raise,2,0.0,12,bodyweight,False,iphone_notes
+2026-03-01,Hanging Leg Raise,3,0.0,12,bodyweight,False,iphone_notes
+2026-03-01,Pull-Up,1,0.0,9,bodyweight,False,iphone_notes
+2026-03-01,Pull-Up,2,0.0,10,bodyweight,False,iphone_notes
+2026-03-01,Pull-Up,3,0.0,7,bodyweight,False,iphone_notes
+2026-03-03,Cable Fly,1,5.0,12,external,False,iphone_notes
+2026-03-03,Cable Fly,2,5.0,11,external,False,iphone_notes
+2026-03-03,Cable Fly,3,5.0,12,external,False,iphone_notes
+2026-03-03,Chest Press,1,70.0,6,external,False,iphone_notes
+2026-03-03,Chest Press,2,65.0,6,external,False,iphone_notes
+2026-03-03,Chest Press,3,65.0,5,external,False,iphone_notes
+2026-03-03,Incline Dumbbell Press,1,28.0,8,external,False,iphone_notes
+2026-03-03,Incline Dumbbell Press,2,28.0,9,external,False,iphone_notes
+2026-03-03,Incline Dumbbell Press,3,28.0,8,external,False,iphone_notes
+2026-03-03,Incline Dumbbell Press,4,28.0,8,external,False,iphone_notes
+2026-03-03,Overhead Triceps Extension,1,13.6,7,external,False,iphone_notes
+2026-03-03,Overhead Triceps Extension,2,13.6,8,external,False,iphone_notes
+2026-03-03,Overhead Triceps Extension,3,13.6,6,external,False,iphone_notes
+2026-03-03,Triceps Pushdown,1,25.0,6,external,False,iphone_notes
+2026-03-03,Triceps Pushdown,2,22.0,8,external,False,iphone_notes
+2026-03-03,Triceps Pushdown,3,20.0,12,external,False,iphone_notes
+2026-03-07,Dips,1,0.0,12,bodyweight,False,iphone_notes
+2026-03-07,Dips,2,0.0,10,bodyweight,False,iphone_notes
+2026-03-07,Dips,3,0.0,8,bodyweight,False,iphone_notes
+2026-03-07,Hanging Leg Raise,1,0.0,12,bodyweight,False,iphone_notes
+2026-03-07,Hanging Leg Raise,2,0.0,12,bodyweight,False,iphone_notes
+2026-03-07,Hanging Leg Raise,3,0.0,12,bodyweight,False,iphone_notes
+2026-03-07,Pull-Up,1,0.0,12,bodyweight,False,iphone_notes
+2026-03-07,Pull-Up,2,0.0,10,bodyweight,False,iphone_notes
+2026-03-07,Pull-Up,3,0.0,7,bodyweight,False,iphone_notes
+2026-03-09,Cable Fly,1,5.0,12,external,False,iphone_notes
+2026-03-09,Cable Fly,2,4.0,12,external,False,iphone_notes
+2026-03-09,Cable Fly,3,4.0,12,external,False,iphone_notes
+2026-03-09,Chest Press,1,70.0,6,external,False,iphone_notes
+2026-03-09,Chest Press,2,65.0,6,external,False,iphone_notes
+2026-03-09,Chest Press,3,60.0,7,external,False,iphone_notes
+2026-03-09,Incline Dumbbell Press,1,30.0,9,external,False,iphone_notes
+2026-03-09,Incline Dumbbell Press,2,30.0,6,external,False,iphone_notes
+2026-03-09,Incline Dumbbell Press,3,28.0,8,external,False,iphone_notes
+2026-03-09,Incline Dumbbell Press,4,28.0,6,external,False,iphone_notes
+2026-03-09,Overhead Triceps Extension,1,13.6,10,external,False,iphone_notes
+2026-03-09,Overhead Triceps Extension,2,13.6,10,external,False,iphone_notes
+2026-03-09,Overhead Triceps Extension,3,11.0,10,external,False,iphone_notes
+2026-03-09,Triceps Pushdown,1,20.0,10,external,False,iphone_notes
+2026-03-09,Triceps Pushdown,2,20.0,8,external,False,iphone_notes
+2026-03-09,Triceps Pushdown,3,20.0,6,external,False,iphone_notes
+2026-03-10,Dumbbell Curl,1,14.0,8,external,False,iphone_notes
+2026-03-10,Dumbbell Curl,2,14.0,8,external,False,iphone_notes
+2026-03-10,Dumbbell Curl,3,14.0,8,external,False,iphone_notes
+2026-03-10,Face Pull,1,30.0,12,external,False,iphone_notes
+2026-03-10,Face Pull,2,25.0,12,external,False,iphone_notes
+2026-03-10,Face Pull,3,30.0,12,external,False,iphone_notes
+2026-03-10,Hammer Curl,1,14.0,8,external,False,iphone_notes
+2026-03-10,Hammer Curl,2,14.0,8,external,False,iphone_notes
+2026-03-10,Hammer Curl,3,14.0,8,external,False,iphone_notes
+2026-03-10,Lat Pulldown,1,84.0,10,external,False,iphone_notes
+2026-03-10,Lat Pulldown,2,84.0,6,external,False,iphone_notes
+2026-03-10,Lat Pulldown,3,77.0,8,external,False,iphone_notes
+2026-03-10,Machine Row,1,57.0,10,external,False,iphone_notes
+2026-03-10,Machine Row,2,57.0,10,external,False,iphone_notes
+2026-03-10,Machine Row,3,57.0,10,external,False,iphone_notes
+2026-03-10,Single Arm Low Row,1,29.0,8,external,False,iphone_notes
+2026-03-10,Single Arm Low Row,2,29.0,8,external,False,iphone_notes
+2026-03-10,Single Arm Low Row,3,29.0,8,external,False,iphone_notes
+2026-03-10,Wrist Curl,1,14.0,12,external,False,iphone_notes
+2026-03-10,Wrist Curl,2,14.0,10,external,False,iphone_notes
+2026-03-13,Dumbbell Romanian Deadlift,1,22.0,10,external,False,iphone_notes
+2026-03-13,Dumbbell Romanian Deadlift,2,22.0,10,external,False,iphone_notes
+2026-03-13,Dumbbell Romanian Deadlift,3,22.0,10,external,False,iphone_notes
+2026-03-13,Dumbbell Shoulder Press,1,24.0,10,external,False,iphone_notes
+2026-03-13,Dumbbell Shoulder Press,2,24.0,10,external,False,iphone_notes
+2026-03-13,Dumbbell Shoulder Press,3,24.0,9,external,False,iphone_notes
+2026-03-13,Hip Adductor,1,70.0,4,external,False,iphone_notes
+2026-03-13,Lateral Raise,1,12.0,12,external,False,iphone_notes
+2026-03-13,Lateral Raise,2,10.0,12,external,False,iphone_notes
+2026-03-13,Lateral Raise,3,10.0,12,external,False,iphone_notes
+2026-03-13,Lateral Raise,4,10.0,12,external,False,iphone_notes
+2026-03-13,Leg Curl,1,65.0,10,external,False,iphone_notes
+2026-03-13,Leg Curl,2,65.0,10,external,False,iphone_notes
+2026-03-13,Leg Curl,3,65.0,10,external,False,iphone_notes
+2026-03-13,Leg Extension,1,85.0,10,external,False,iphone_notes
+2026-03-13,Leg Extension,2,85.0,8,external,False,iphone_notes
+2026-03-13,Leg Extension,3,75.0,12,external,False,iphone_notes
+2026-03-13,Squat,1,60.0,10,external,False,iphone_notes
+2026-03-13,Squat,2,90.0,5,external,False,iphone_notes
+2026-03-13,Squat,3,80.0,6,external,False,iphone_notes
+2026-03-13,Squat,4,80.0,6,external,False,iphone_notes
+2026-03-15,Dips,1,0.0,12,bodyweight,False,iphone_notes
+2026-03-15,Dips,2,0.0,12,bodyweight,False,iphone_notes
+2026-03-15,Dips,3,0.0,10,bodyweight,False,iphone_notes
+2026-03-15,Hanging Leg Raise,1,0.0,12,bodyweight,False,iphone_notes
+2026-03-15,Hanging Leg Raise,2,0.0,12,bodyweight,False,iphone_notes
+2026-03-15,Hanging Leg Raise,3,0.0,12,bodyweight,False,iphone_notes
+2026-03-15,Pull-Up,1,0.0,16,bodyweight,False,iphone_notes
+2026-03-15,Pull-Up,2,0.0,12,bodyweight,False,iphone_notes
+2026-03-15,Pull-Up,3,0.0,9,bodyweight,False,iphone_notes
+2026-03-17,Cable Lateral Raise,1,4.5,8,external,False,iphone_notes
+2026-03-17,Cable Lateral Raise,2,4.5,8,external,False,iphone_notes
+2026-03-17,Cable Lateral Raise,3,4.5,8,external,False,iphone_notes
+2026-03-17,Dumbbell Shoulder Press,1,26.0,10,external,False,iphone_notes
+2026-03-17,Dumbbell Shoulder Press,2,28.0,7,external,False,iphone_notes
+2026-03-17,Dumbbell Shoulder Press,3,26.0,7,external,False,iphone_notes
+2026-03-17,Dumbbell Shoulder Press,4,26.0,7,external,False,iphone_notes
+2026-03-17,Lateral Raise,1,9.0,12,external,False,iphone_notes
+2026-03-17,Lateral Raise,2,9.0,15,external,False,iphone_notes
+2026-03-17,Lateral Raise,3,10.0,15,external,False,iphone_notes
+2026-03-17,Lateral Raise,4,10.0,12,external,False,iphone_notes
+2026-03-17,Rear Delt Raise,1,8.0,12,external,False,iphone_notes
+2026-03-17,Rear Delt Raise,2,8.0,10,external,False,iphone_notes
+2026-03-17,Rear Delt Raise,3,6.0,12,external,False,iphone_notes
+2026-03-17,Shrug,1,20.0,10,external,False,iphone_notes
+2026-03-17,Shrug,2,20.0,10,external,False,iphone_notes
+2026-03-17,Shrug,3,20.0,10,external,False,iphone_notes
+2026-03-21,Dips,1,0.0,11,bodyweight,False,iphone_notes
+2026-03-21,Dips,2,0.0,12,bodyweight,False,iphone_notes
+2026-03-21,Dips,3,0.0,10,bodyweight,False,iphone_notes
+2026-03-21,Dips,4,0.0,1,bodyweight,False,iphone_notes
+2026-03-21,Pull-Up,1,0.0,13,bodyweight,False,iphone_notes
+2026-03-21,Pull-Up,2,0.0,14,bodyweight,False,iphone_notes
+2026-03-21,Pull-Up,3,0.0,8,bodyweight,False,iphone_notes
+2026-03-21,Pull-Up,4,0.0,7,bodyweight,False,iphone_notes
+2026-03-26,Cable Fly,1,5.0,12,external,False,iphone_notes
+2026-03-26,Cable Fly,2,5.0,12,external,False,iphone_notes
+2026-03-26,Cable Fly,3,5.0,12,external,False,iphone_notes
+2026-03-26,Cable Lateral Raise,1,4.5,8,external,False,iphone_notes
+2026-03-26,Cable Lateral Raise,2,4.5,8,external,False,iphone_notes
+2026-03-26,Cable Lateral Raise,3,4.5,8,external,False,iphone_notes
+2026-03-26,Chest Press,1,60.0,10,external,False,iphone_notes
+2026-03-26,Chest Press,2,60.0,10,external,False,iphone_notes
+2026-03-26,Chest Press,3,60.0,10,external,False,iphone_notes
+2026-03-26,Dumbbell Shoulder Press,1,28.0,7,external,False,iphone_notes
+2026-03-26,Dumbbell Shoulder Press,2,28.0,8,external,False,iphone_notes
+2026-03-26,Dumbbell Shoulder Press,3,28.0,6,external,False,iphone_notes
+2026-03-26,Dumbbell Shoulder Press,4,26.0,6,external,False,iphone_notes
+2026-03-26,Incline Dumbbell Press,1,32.0,7,external,False,iphone_notes
+2026-03-26,Incline Dumbbell Press,2,32.0,7,external,False,iphone_notes
+2026-03-26,Incline Dumbbell Press,3,30.0,7,external,False,iphone_notes
+2026-03-26,Incline Dumbbell Press,4,30.0,7,external,False,iphone_notes
+2026-03-26,Lateral Raise,1,9.0,12,external,False,iphone_notes
+2026-03-26,Lateral Raise,2,9.0,15,external,False,iphone_notes
+2026-03-26,Lateral Raise,3,10.0,15,external,False,iphone_notes
+2026-03-26,Lateral Raise,4,10.0,12,external,False,iphone_notes
+2026-03-26,Overhead Triceps Extension,1,13.6,6,external,False,iphone_notes
+2026-03-26,Overhead Triceps Extension,2,11.0,10,external,False,iphone_notes
+2026-03-26,Overhead Triceps Extension,3,11.0,10,external,False,iphone_notes
+2026-03-26,Rear Delt Raise,1,8.0,12,external,False,iphone_notes
+2026-03-26,Rear Delt Raise,2,8.0,10,external,False,iphone_notes
+2026-03-26,Rear Delt Raise,3,6.0,12,external,False,iphone_notes
+2026-03-26,Shrug,1,20.0,10,external,False,iphone_notes
+2026-03-26,Shrug,2,20.0,10,external,False,iphone_notes
+2026-03-26,Shrug,3,20.0,10,external,False,iphone_notes
+2026-03-26,Triceps Pushdown,1,20.0,10,external,False,iphone_notes
+2026-03-26,Triceps Pushdown,2,25.0,12,external,False,iphone_notes
+2026-03-26,Triceps Pushdown,3,25.0,12,external,False,iphone_notes
