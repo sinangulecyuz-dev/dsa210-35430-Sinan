@@ -17,7 +17,11 @@ Cleaning decisions:
   * 1 Aug - 21 Sep 2026 is dropped: I was building the app and most entries were test data
     (e.g. bench press logged at 1 kg). Self-reported: entries after 22 Sep are ~90% real.
   * exercise names use canonical_exercise_name, falling back to the raw name
-  * the 2 sets logged in lbs are converted to kg
+  * the only 2 sets marked "lbs" (Lat Pulldown, 15 Oct 2026) were entered in kg with the wrong
+    unit selected (60/70 kg fits the next sessions: 70/77, then 84). They are kept as kg.
+  * Lat Pulldown on 4 Oct 2026 was done at a different gym (McFit) on a different machine.
+    These sets are kept but relabelled "Lat Pulldown (other machine)" so they do not distort
+    the main strength series. From 15 Oct 2026 all sessions are at the Sabancı University gym.
 """
 from __future__ import annotations
 
@@ -44,8 +48,9 @@ def main() -> pd.DataFrame:
 
     df = df[(df.date < TEST_START) | (df.date > TEST_END)].copy()
     df["exercise"] = df["canonical_exercise_name"].fillna(df["exercise"])
-    lbs = df["weight_unit"].eq("lbs")
-    df.loc[lbs, "weight_kg"] = (df.loc[lbs, "weight_kg"] * 0.4536).round(1)
+    other = df["exercise"].eq("Lat Pulldown") & df["date"].isin(pd.to_datetime(["2026-10-04"]))
+    df.loc[other, "exercise"] = "Lat Pulldown (other machine)"
+    # "lbs" entries are unit mistakes (see docstring) -> values are already kg, no conversion
 
     df = df[KEEP].copy()
     df["failed"] = df.reps == 0
